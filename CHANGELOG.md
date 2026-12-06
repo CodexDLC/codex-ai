@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.2.7] - 2026-12-06
+
+### Changed
+
+- Allow `codex-core` releases from `0.2.2` through the `0.x` series while preserving the existing minimum API baseline.
+- Refresh the development lockfile selections for identified security fixes.
+
 ## [0.2.6] - 2026-10-09
 
 ### Added
