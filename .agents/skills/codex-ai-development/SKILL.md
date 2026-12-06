@@ -12,3 +12,5 @@ Before architecture or cross-module changes, follow the graphify rules in the re
 Use the relevant optional extra when verifying a provider. Run focused unit tests for changed behavior and the applicable quality checks. Integration tests can require API credentials; do not inspect or expose local secrets. For changes to packaged skill delivery, verify a built wheel and install/update/status/delete in an isolated project.
 
 The repository source skill is authored here; any installed consumer copy and its manifest belong to the installer. Keep source and installed ownership separate. Typical checks from the repository root are `python -m pytest tests/unit -q`, `python -m ruff check src tests`, and `python -m mypy src`. Verify package artifact contents when changing delivery; inspect failures rather than accepting a silent test run.
+
+For internal Codex library version bounds, follow the [canonical internal Python library dependency policy](https://github.com/CodexDLC/codex-docs/blob/main/docs/ecosystem/version-policy.md#internal-python-library-dependencies).
